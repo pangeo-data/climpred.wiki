@@ -1,5 +1,3 @@
-# Sample Data
-
 ``climpred`` provides example datasets from the MPI-ESM-LR decadal prediction ensemble and the CESM decadal prediction ensemble. See the [example notebooks](https://github.com/bradyrx/climpred/tree/master/notebooks) in the Github repository to see them in use.
 
 You can view the datasets available to be loaded with the ``get_datasets()`` command:
