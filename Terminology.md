@@ -1,0 +1,1 @@
+TODO: *Add climate decadal prediction terminology here. Different initialization strategies, perfect model vs. reference, potential predictability vs. skill, etc.*
