@@ -1,5 +1,3 @@
-# Metrics
-
 All high-level functions have an optional "metric" flag that can be called to determine which metric is used in computing predictability (potential predictability or skill).
 
 
