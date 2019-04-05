@@ -6,7 +6,7 @@ we compare the forecast. These metrics can also be applied in reference
 to a control simulation, hindcast, etc. This would just change the resulting
 score from referencing skill to referencing potential predictability.
 
-## Deterministic
+# Deterministic
 
 Deterministic metrics quantify the level to which the forecast predicts the observations. These metrics are just a special case of probabilistic metrics where a value of 100% is assigned to the forecasted value [1].
 
@@ -49,7 +49,7 @@ The square root of the average of the squared differences between forecasts and 
 
 ![](https://i.imgur.com/xtvKLjv.png)
 
-## Probabilistic
+# Probabilistic
 
 `climpred` currently does not support probabilistic metrics. Please contact us if you're interested in spinning this up!
 
