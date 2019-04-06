@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/bradyrx/climpred/wiki)
 * [Terminology](https://github.com/bradyrx/climpred/wiki/Terminology)
+* [climpred Objects](https://github.com/bradyrx/climpred/wiki/climpred-objects)
 
 **Features**
 
