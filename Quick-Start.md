@@ -1,0 +1,1 @@
+*TODO*: Make a "quick start" guide, as suggested in https://github.com/bradyrx/climpred/issues/90.
