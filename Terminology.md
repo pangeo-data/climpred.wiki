@@ -10,7 +10,7 @@ Terminology is often confusing and highly variable amongst those that make predi
 
 *(Potential) Predictability*: This characterizes the "ability to be predicted" rather than the current "ability to predict." One acquires this by computing the anomaly correlation coefficient (ACC) between the prediction ensemble and the control run (in a perfect-model setup) or the reconstruction that initialized it (in a reference-based setup). 
 
-*Skill*: 
+*Skill*: This characterizes the current ability of the ensemble forecasting system to predict the real world. This is derived by computing the ACC between the prediction ensemble and observations of the real world.
 
 ## Forecasting
 
@@ -24,7 +24,7 @@ Terminology is often confusing and highly variable amongst those that make predi
 
 ## Simulations
 
-*Reconstruction/Assimilation*:
+*Reconstruction/Reanalysis/Assimilation*:
 
 ## References
 
