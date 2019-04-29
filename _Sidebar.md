@@ -1,6 +1,7 @@
 ## climpred
 * [Home](https://github.com/bradyrx/climpred/wiki)
 * [Prediction Terminology](https://github.com/bradyrx/climpred/wiki/Terminology)
+* [Dimension Names](https://github.com/bradyrx/climpred/wiki/Dimension-Names)
 
 **Tutorial**
 * [Quick Start](https://github.com/bradyrx/climpred/wiki/Quick-Start)
