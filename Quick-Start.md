@@ -1,1 +1,1 @@
-*TODO*: Make a "quick start" guide, as suggested in https://github.com/bradyrx/climpred/issues/90.
+*TODO*: Make a "quick start" guide, such as [here](https://mpas-analysis.readthedocs.io/en/master/quick_start.html)
