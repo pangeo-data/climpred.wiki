@@ -5,14 +5,16 @@ You can view the datasets available to be loaded with the ``get_datasets()`` com
 ```python
   from climpred.loadutils import get_datasets
   get_datasets()
-  >>> 'MPI-DP-1D': decadal prediction ensemble area averages of SST/SSS/AMO.
-  >>> 'MPI-DP-3D': decadal prediction ensemble lat/lon/time of SST/SSS/AMO.
+  >>> 'MPI-PM-DP-1D': decadal prediction ensemble area averages of SST/SSS/AMO.
+  >>> 'MPI-PM-DP-3D': decadal prediction ensemble lat/lon/time of SST/SSS/AMO.
   >>> 'MPI-control-1D': area averages for the control run of SST/SSS.
   >>> 'MPI-control-3D': lat/lon/time for the control run of SST/SSS.
-  >>> 'CESM-DP': decadal prediction ensemble of global mean SSTs.
+  >>> 'CESM-DP-SST': decadal prediction ensemble of global mean SSTs.
+  >>> 'CESM-DP-SSS': decadal prediction ensemble of global mean SSS.
   >>> 'CESM-LE': uninitialized ensemble of global mean SSTs.
   >>> 'ERSST': observations of global mean SSTs.
-  >>> 'CESM-reference': hindcast simulation that initializes CESM-DP.
+  >>> 'FOSI-SST': reconstruction of global mean SSTs.
+  >>> 'FOSI-SSS': reconstruction of global mean SSS.
 ```
 
 From here, loading a dataset is easy. Note that you need to be connected to the internet for this to work -- the datasets are being pulled from the ``climpred`` repository. Once loaded, it is cached on your computer so you can reload extremely quickly. These datasets are very small (< 1MB each) so they won't take up much space.:
