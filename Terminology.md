@@ -4,7 +4,7 @@ Terminology is often confusing and highly variable amongst those that make predi
 
 *perfect model experiment*:
 
-*reference ensemble*:
+*reference ensemble*: (would like a citation for this as a real term)
 
 ## Comparisons
 
