@@ -3,7 +3,7 @@ All high-level functions have an optional "metric" flag that can be called to de
 
 **Note**: We use the phrase 'observations' here to refer to the 'truth' data to which
 we compare the forecast. These metrics can also be applied in reference
-to a control simulation, hindcast, etc. This would just change the resulting
+to a control simulation, reconstruction, observations, etc. This would just change the resulting
 score from referencing skill to referencing potential predictability.
 
 # Deterministic
