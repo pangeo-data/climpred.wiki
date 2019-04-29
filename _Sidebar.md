@@ -6,6 +6,7 @@
 
 **Tutorial**
 * [Quick Start](https://github.com/bradyrx/climpred/wiki/Quick-Start)
+* [Demo Notebooks](https://github.com/bradyrx/climpred/wiki/Demo-Notebooks)
 * [Sample Data](https://github.com/bradyrx/climpred/wiki/Sample-Data)
 
 **Features**
