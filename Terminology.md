@@ -1,1 +1,33 @@
-TODO: *Add climate decadal prediction terminology here. Different initialization strategies, perfect model vs. reference, potential predictability vs. skill, etc.*
+Terminology is often confusing and highly variable amongst those that make predictions in the geoscience community. Here we define some common terms in climate prediction and how we use them in `climpred`.
+
+## Initialization Strategy
+
+*perfect model experiment*:
+
+*reference ensemble*:
+
+## Comparisons
+
+*(Potential) Predictability*: This characterizes the "ability to be predicted" rather than the current "ability to predict." One acquires this by computing the anomaly correlation coefficient (ACC) between the prediction ensemble and the control run (in a perfect-model setup) or the reconstruction that initialized it (in a reference-based setup). 
+
+*Skill*: 
+
+## Forecasting
+
+*Prediction*:
+
+*Projection*: An estimate of the future climate that is dependent on the externally forced climate response, such as anthropogenic greenhouse gases, aerosols, and volcanic eruptions [[2]](https://doi.org/10.1175/BAMS-D-12-00241.1).
+
+*Retrospective forecast/hindcast*: Initialized forecasts of past cases [[2]](https://doi.org/10.1175/BAMS-D-12-00241.1). The former term is preferred, since "hindcast" is used by the ocean reanalysis community to describe an atmosphere-forced ocean-only simulation.
+
+*Uninitialized Ensemble*: 
+
+## Simulations
+
+*Reconstruction/Assimilation*:
+
+## References
+
+1. Boer, G. J., Smith, D. M., Cassou, C., Doblas-Reyes, F., Danabasoglu, G., Kirtman, B., Kushnir, Y., Kimoto, M., Meehl, G. A., Msadek, R., Mueller, W. A., Taylor, K. E., Zwiers, F., Rixen, M., Ruprich-Robert, Y., and Eade, R.: The Decadal Climate Prediction Project (DCPP) contribution to CMIP6, Geosci. Model Dev., 9, 3751-3777, https://doi.org/10.5194/gmd-9-3751-2016, 2016. 
+
+2. Meehl, G. A., Goddard, L., Boer, G., Burgman, R., Branstator, G., Cassou, C., ... & Karspeck, A. (2014). Decadal climate prediction: an update from the trenches. Bulletin of the American Meteorological Society, 95(2), 243-267. https://doi.org/10.1175/BAMS-D-12-00241.1
