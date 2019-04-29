@@ -12,4 +12,8 @@
 * [Metrics](https://github.com/bradyrx/climpred/wiki/Prediction-Metrics)
 * [Comparisons](https://github.com/bradyrx/climpred/wiki/Comparisons)
 
+**Contribute**
+* [How to Contribute](https://github.com/bradyrx/climpred/wiki/How-to-Contribute)
+* [Contributors](https://github.com/bradyrx/climpred/wiki/Contributors)
+
 
